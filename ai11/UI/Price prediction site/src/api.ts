@@ -52,7 +52,7 @@ async function fetchWithFallback(path: string, init: RequestInit): Promise<Respo
 async function extractErrorMessage(response: Response): Promise<string> {
   const fallback = `Http status ${response.status} (${response.statusText || "Request failed"})`;
 
-  let rawText = "";
+  let rawText: string;
   try {
     rawText = await response.text();
   } catch {
