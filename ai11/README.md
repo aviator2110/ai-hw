@@ -85,14 +85,26 @@ PriceAZN,Bedrooms,Bathrooms,Sqm,City
 
 ## Скриншоты
 
+### Цена на квартиру до обучения
+
+![alt text](image.png)
+
 ### Добавление квартиры
 
-<!-- скриншот -->
+![alt text](image-1.png)
+
+![alt text](image-2.png)
 
 ### Импорт CSV
 
-<!-- скриншот -->
+![alt text](image-3.png)
+
+![alt text](image-4.png)
 
 ### Результат переобучения
 
-<!-- скриншот -->
+![alt text](image-5.png)
+
+### Цена на квартиру после обучения
+
+![alt text](image-6.png)

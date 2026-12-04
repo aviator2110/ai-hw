@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Price Prediction Web API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee871e6b2a77d6326aa3f03f57a50090daaa47f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+921c2faf1ba64b46ef1550d03074e9a9e0a02a11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Price Prediction Web API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Price Prediction Web API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
